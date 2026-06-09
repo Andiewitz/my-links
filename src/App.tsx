@@ -62,7 +62,7 @@ function App() {
           initial={{ opacity: 0, y: 8 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, delay: 0.2 }}
-          className="mb-12"
+          className="mb-6"
         >
           <SocialLinks socials={config.socials} />
         </motion.div>
@@ -72,7 +72,7 @@ function App() {
           initial={{ opacity: 0, y: 12 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, delay: 0.3 }}
-          className="w-full py-16 flex items-center justify-center min-h-[360px]"
+          className="w-full py-4 flex items-center justify-center min-h-[320px]"
         >
           <div className="relative w-full max-w-[28rem] flex justify-center">
             <DisplayCards cards={cardsData} />
