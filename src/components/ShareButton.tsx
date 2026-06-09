@@ -16,7 +16,7 @@ export function ShareButton() {
       onClick={handleCopy}
       whileHover={{ scale: 1.05, y: -1 }}
       whileTap={{ scale: 0.95 }}
-      className="fixed bottom-8 right-8 bg-violet-600 hover:bg-violet-500 text-white px-4 py-3 rounded-2xl shadow-2xl shadow-violet-900/50 flex items-center gap-2.5 font-semibold text-sm z-50 border border-violet-400/20 backdrop-blur-sm transition-colors"
+      className="fixed bottom-8 right-8 bg-primary text-primary-foreground hover:bg-primary/90 px-4 py-3 rounded-2xl shadow-xl flex items-center gap-2.5 font-semibold text-sm z-50 border border-border transition-colors"
     >
       <AnimatePresence mode="wait">
         {copied ? (

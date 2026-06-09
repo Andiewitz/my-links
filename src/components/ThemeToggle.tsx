@@ -26,7 +26,7 @@ export function ThemeToggle() {
       onClick={() => setIsDark(!isDark)}
       whileHover={{ scale: 1.05 }}
       whileTap={{ scale: 0.95 }}
-      className="p-2.5 rounded-xl bg-white/5 border border-white/10 text-white/40 hover:text-white hover:bg-white/10 hover:border-white/20 transition-all backdrop-blur-sm"
+      className="p-2.5 rounded-xl bg-muted border border-border text-muted-foreground hover:text-foreground transition-all"
       aria-label="Toggle theme"
     >
       <motion.div

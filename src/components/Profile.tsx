@@ -18,7 +18,7 @@ export function Profile({ name, bio, avatarUrl, badge }: ProfileProps) {
     >
       {/* Avatar */}
       <div className="relative group">
-        <div className="w-24 h-24 rounded-3xl overflow-hidden ring-2 ring-white/10 shadow-2xl shadow-violet-900/40 rotate-[-2deg] group-hover:rotate-0 transition-transform duration-500">
+        <div className="w-24 h-24 rounded-3xl overflow-hidden ring-2 ring-border shadow-xl rotate-[-2deg] group-hover:rotate-0 transition-transform duration-500">
           <img src={avatarUrl} alt={name} className="w-full h-full object-cover" />
         </div>
         {/* Online badge */}
@@ -26,7 +26,7 @@ export function Profile({ name, bio, avatarUrl, badge }: ProfileProps) {
           initial={{ opacity: 0, scale: 0 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ delay: 0.5, type: 'spring' }}
-          className="absolute -bottom-1.5 -right-1.5 bg-emerald-500 p-1 rounded-full ring-2 ring-[#0a0a0f] shadow-lg shadow-emerald-900/50"
+          className="absolute -bottom-1.5 -right-1.5 bg-emerald-500 p-1 rounded-full ring-2 ring-background shadow-md shadow-emerald-500/20"
         >
           <CheckCircle size={12} className="text-white" strokeWidth={3} />
         </motion.div>
@@ -35,14 +35,14 @@ export function Profile({ name, bio, avatarUrl, badge }: ProfileProps) {
       {/* Name + badge + bio */}
       <div className="space-y-2">
         <div className="flex items-center justify-center gap-2.5">
-          <h1 className="text-2xl font-bold tracking-tight text-white">{name}</h1>
+          <h1 className="text-2xl font-bold tracking-tight text-foreground">{name}</h1>
           {badge && (
-            <span className="px-2.5 py-0.5 bg-violet-500/15 text-violet-300 text-[10px] font-semibold uppercase tracking-widest rounded-full border border-violet-500/25">
+            <span className="px-2.5 py-0.5 bg-muted text-muted-foreground text-[10px] font-semibold uppercase tracking-widest rounded-full border border-border">
               {badge}
             </span>
           )}
         </div>
-        <p className="text-[14px] text-white/50 max-w-xs mx-auto leading-relaxed font-normal">
+        <p className="text-[14px] text-muted-foreground max-w-xs mx-auto leading-relaxed font-normal">
           {bio}
         </p>
       </div>

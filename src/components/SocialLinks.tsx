@@ -31,14 +31,14 @@ export function SocialLinks({ socials }: SocialLinksProps) {
           }}
           whileHover={{ y: -2, scale: 1.08 }}
           whileTap={{ scale: 0.93 }}
-          className="group w-10 h-10 flex items-center justify-center rounded-xl bg-white/5 border border-white/10 backdrop-blur-sm transition-all duration-200 hover:bg-white/10 hover:border-white/20"
+          className="group w-10 h-10 flex items-center justify-center rounded-xl bg-muted border border-border transition-all duration-200 hover:bg-muted/80 hover:border-border/80"
           aria-label={social.name}
           title={social.name}
           style={{ '--icon-color': social.color } as React.CSSProperties}
         >
           <social.Icon
             size={18}
-            className="text-white/40 group-hover:text-[var(--icon-color)] transition-colors duration-200"
+            className="text-muted-foreground group-hover:text-[var(--icon-color)] transition-colors duration-200"
           />
         </motion.a>
       ))}
