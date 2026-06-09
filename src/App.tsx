@@ -1,6 +1,5 @@
 import { Profile } from './components/Profile';
 import { SocialLinks } from './components/SocialLinks';
-import { ThemeToggle } from './components/ThemeToggle';
 import { ShareButton } from './components/ShareButton';
 import DisplayCards from './components/ui/display-cards';
 import { config } from './data/config';
@@ -37,16 +36,15 @@ function App() {
       <div className="w-full max-w-xl flex flex-col items-center">
         
         {/* Header bar */}
-        <div className="w-full flex justify-between items-center mb-10">
+        <div className="w-full flex justify-center items-center mb-10">
           <motion.div
-            initial={{ opacity: 0, x: -10 }}
-            animate={{ opacity: 1, x: 0 }}
+            initial={{ opacity: 0, y: -8 }}
+            animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.4 }}
             className="px-3 py-1 rounded-full bg-muted border border-border text-[10px] font-bold uppercase tracking-widest text-muted-foreground"
           >
             ✦ Creator Stack
           </motion.div>
-          <ThemeToggle />
         </div>
 
         {/* Profile Info */}

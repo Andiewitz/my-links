@@ -31,7 +31,7 @@ export function SocialLinks({ socials }: SocialLinksProps) {
           }}
           whileHover={{ y: -2, scale: 1.08 }}
           whileTap={{ scale: 0.93 }}
-          className="group w-10 h-10 flex items-center justify-center rounded-xl bg-muted border border-border transition-all duration-200 hover:bg-muted/80 hover:border-border/80"
+          className="group w-10 h-10 flex items-center justify-center rounded-xl bg-muted border border-zinc-300 dark:border-zinc-800 transition-all duration-200 hover:bg-muted/80 hover:border-zinc-400 dark:hover:border-zinc-700"
           aria-label={social.name}
           title={social.name}
           style={{ '--icon-color': social.color } as React.CSSProperties}

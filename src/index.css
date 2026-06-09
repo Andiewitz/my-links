@@ -1,27 +1,14 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
 @import "tailwindcss";
 
-@variant dark (&:where(.dark, .dark *));
-
 @theme {
   --font-sans: 'Inter', system-ui, sans-serif;
 
-  /* Standard clean Shadcn-like light/dark palette */
-  --color-background: #ffffff;
-  --color-foreground: #09090b;
-  --color-muted: #f4f4f5;
-  --color-muted-foreground: #71717a;
-  --color-border: #e4e4e7;
-  --color-primary: #18181b;
-  --color-primary-foreground: #fafafa;
-}
-
-/* Dark theme overrides in Tailwind v4 */
-.dark {
+  /* Standard clean Shadcn-like dark theme (only dark theme) */
   --color-background: #09090b;
   --color-foreground: #fafafa;
-  --color-muted: #27272a;
-  --color-muted-foreground: #a1a1aa;
+  --color-muted: #18181b;
+  --color-muted-foreground: #71717a;
   --color-border: #27272a;
   --color-primary: #fafafa;
   --color-primary-foreground: #18181b;
@@ -29,6 +16,10 @@
 
 /* ── Base ── */
 *, *::before, *::after { box-sizing: border-box; }
+
+html {
+  color-scheme: dark;
+}
 
 body {
   margin: 0;
@@ -38,5 +29,4 @@ body {
   font-feature-settings: "cv02", "cv03", "cv04", "cv11";
   -webkit-font-smoothing: antialiased;
   min-height: 100dvh;
-  transition: background-color 0.3s, color 0.3s;
 }
