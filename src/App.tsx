@@ -7,14 +7,17 @@ import { config } from './data/config';
 import { motion } from 'framer-motion';
 
 function App() {
-  const cardsData = config.links.map((link, idx) => {
+    const cardsData = config.links.map((link, idx) => {
     let className = "";
     if (idx === 0) {
-      className = "[grid-area:stack] z-[30] hover:z-[50] hover:-translate-y-10 before:absolute before:w-[100%] before:outline-1 before:rounded-xl before:outline-border before:h-[100%] before:content-[''] before:bg-blend-overlay before:bg-background/50 grayscale-[100%] hover:before:opacity-0 before:transition-opacity before:duration-700 hover:grayscale-0 before:left-0 before:top-0";
+      // Top card (Featured): fully active, hovers up
+      className = "[grid-area:stack] z-[30] hover:z-[50] hover:-translate-y-10";
     } else if (idx === 1) {
+      // Middle card (Popular): grayscale, translated down/right, hovers up slightly
       className = "[grid-area:stack] z-[20] hover:z-[50] translate-x-12 translate-y-10 hover:-translate-y-1 before:absolute before:w-[100%] before:outline-1 before:rounded-xl before:outline-border before:h-[100%] before:content-[''] before:bg-blend-overlay before:bg-background/50 grayscale-[100%] hover:before:opacity-0 before:transition-opacity before:duration-700 hover:grayscale-0 before:left-0 before:top-0";
     } else {
-      className = "[grid-area:stack] z-[10] hover:z-[50] translate-x-24 translate-y-20 hover:translate-y-10";
+      // Bottom card (New): grayscale, translated further down/right, hovers up slightly
+      className = "[grid-area:stack] z-[10] hover:z-[50] translate-x-24 translate-y-20 hover:translate-y-10 before:absolute before:w-[100%] before:outline-1 before:rounded-xl before:outline-border before:h-[100%] before:content-[''] before:bg-blend-overlay before:bg-background/50 grayscale-[100%] hover:before:opacity-0 before:transition-opacity before:duration-700 hover:grayscale-0 before:left-0 before:top-0";
     }
 
     return {
