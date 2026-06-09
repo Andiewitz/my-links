@@ -10,14 +10,14 @@ function App() {
     const cardsData = config.links.map((link, idx) => {
     let className = "";
     if (idx === 0) {
-      // Top card (Featured): fully active, hovers up
-      className = "[grid-area:stack] z-[30] hover:z-[50] hover:-translate-y-10";
+      // Card 1 (Featured): at the back, grayscale, hovers up
+      className = "[grid-area:stack] z-[10] hover:z-[50] hover:-translate-y-10 before:absolute before:w-[100%] before:outline-1 before:rounded-xl before:outline-border before:h-[100%] before:content-[''] before:bg-blend-overlay before:bg-background/50 grayscale-[100%] hover:before:opacity-0 before:transition-opacity before:duration-700 hover:grayscale-0 before:left-0 before:top-0";
     } else if (idx === 1) {
-      // Middle card (Popular): grayscale, translated down/right, hovers up slightly
+      // Card 2 (Popular): in the middle, grayscale, translated down/right, hovers up slightly
       className = "[grid-area:stack] z-[20] hover:z-[50] translate-x-12 translate-y-10 hover:-translate-y-1 before:absolute before:w-[100%] before:outline-1 before:rounded-xl before:outline-border before:h-[100%] before:content-[''] before:bg-blend-overlay before:bg-background/50 grayscale-[100%] hover:before:opacity-0 before:transition-opacity before:duration-700 hover:grayscale-0 before:left-0 before:top-0";
     } else {
-      // Bottom card (New): grayscale, translated further down/right, hovers up slightly
-      className = "[grid-area:stack] z-[10] hover:z-[50] translate-x-24 translate-y-20 hover:translate-y-10 before:absolute before:w-[100%] before:outline-1 before:rounded-xl before:outline-border before:h-[100%] before:content-[''] before:bg-blend-overlay before:bg-background/50 grayscale-[100%] hover:before:opacity-0 before:transition-opacity before:duration-700 hover:grayscale-0 before:left-0 before:top-0";
+      // Card 3 (New): at the front (on top), active, translated further down/right, hovers up slightly
+      className = "[grid-area:stack] z-[30] hover:z-[50] translate-x-24 translate-y-20 hover:translate-y-10";
     }
 
     return {
