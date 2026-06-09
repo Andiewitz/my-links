@@ -1,5 +1,4 @@
 import { motion } from 'framer-motion';
-import { CheckCircle } from 'lucide-react';
 
 interface ProfileProps {
   name: string;
@@ -20,15 +19,6 @@ export function Profile({ name, bio, avatarUrl }: ProfileProps) {
         <div className="w-24 h-24 rounded-3xl overflow-hidden ring-2 ring-border shadow-xl rotate-[-2deg] group-hover:rotate-0 transition-transform duration-500">
           <img src={avatarUrl} alt={name} className="w-full h-full object-cover" />
         </div>
-        {/* Online badge */}
-        <motion.div
-          initial={{ opacity: 0, scale: 0 }}
-          animate={{ opacity: 1, scale: 1 }}
-          transition={{ delay: 0.5, type: 'spring' }}
-          className="absolute -bottom-1.5 -right-1.5 bg-emerald-500 p-1 rounded-full ring-2 ring-background shadow-md shadow-emerald-500/20"
-        >
-          <CheckCircle size={12} className="text-white" strokeWidth={3} />
-        </motion.div>
       </div>
 
       {/* Name + bio */}
