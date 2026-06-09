@@ -1,70 +1,44 @@
-import { FaGithub, FaXTwitter, FaLinkedin, FaInstagram, FaYoutube } from 'react-icons/fa6';
-import { FiGlobe } from 'react-icons/fi';
+import { Globe, Briefcase, Github, Twitter, Linkedin, Instagram, Youtube } from 'lucide-react';
 
 export const config = {
   profile: {
     name: 'Andrei Web',
-    bio: 'Full-stack Developer | Open Source Contributor | Tech Enthusiast',
-    avatarUrl: '/profile.jpg', // Using local image from public folder
+    bio: 'Full-stack Developer · Open Source Contributor · Tech Enthusiast',
+    avatarUrl: '/profile.jpg',
+    badge: 'Open to Work',
   },
   socials: [
-    {
-      name: 'GitHub',
-      url: 'https://github.com/Andiewitz',
-      icon: FaGithub,
-      color: '#181717',
-      darkColor: '#ffffff',
-    },
-    {
-      name: 'X (Twitter)',
-      url: 'https://x.com/andrei_gracie',
-      icon: FaXTwitter,
-      color: '#000000',
-      darkColor: '#ffffff',
-    },
-    {
-      name: 'LinkedIn',
-      url: 'https://www.linkedin.com/in/andrei-g-b02017390/',
-      icon: FaLinkedin,
-      color: '#0A66C2',
-      darkColor: '#00a0dc',
-    },
-    {
-      name: 'Instagram',
-      url: 'https://www.instagram.com/vhernardgalleto/',
-      icon: FaInstagram,
-      color: '#E4405F',
-      darkColor: '#ff5c7c',
-    },
-    {
-      name: 'YouTube',
-      url: 'https://www.youtube.com/@ilikeburge',
-      icon: FaYoutube,
-      color: '#FF0000',
-      darkColor: '#ff4d4d',
-    },
+    { name: 'GitHub',    url: 'https://github.com/Andiewitz',                      Icon: Github,    color: '#a78bfa' },
+    { name: 'X',         url: 'https://x.com/andrei_gracie',                        Icon: Twitter,   color: '#a78bfa' },
+    { name: 'LinkedIn',  url: 'https://www.linkedin.com/in/andrei-g-b02017390/',    Icon: Linkedin,  color: '#38bdf8' },
+    { name: 'Instagram', url: 'https://www.instagram.com/vhernardgalleto/',         Icon: Instagram, color: '#ec4899' },
+    { name: 'YouTube',   url: 'https://www.youtube.com/@ilikeburge',                Icon: Youtube,   color: '#f87171' },
   ],
   links: [
     {
       title: 'Meshwork Studio',
       url: 'https://meshwork-studio.up.railway.app',
-      description: 'The main workspace application for collaborative projects.',
-      icon: FiGlobe,
-      color: '#5551FF',
-      darkColor: '#7a77ff',
+      description: 'The main workspace application for collaborative projects and real-time design.',
+      Icon: Globe,
+      iconColor: '#a78bfa',
+      status: 'Live',
+      meta: 'SaaS',
+      tags: ['Collaboration', 'Design', 'Real-time'],
+      cta: 'Launch app →',
+      colSpan: 2,
+      hasPersistentHover: true,
     },
     {
-      title: 'My Dev Portfolio',
+      title: 'Dev Portfolio',
       url: 'https://andys-portfolio-site.vercel.app',
-      description: 'Check out my full collection of web development work.',
-      icon: FiGlobe,
-      color: '#000000',
-      darkColor: '#ffffff',
+      description: 'Full collection of web development work, case studies and experiments.',
+      Icon: Briefcase,
+      iconColor: '#34d399',
+      status: 'Updated',
+      meta: 'Portfolio',
+      tags: ['React', 'Next.js', 'Design'],
+      cta: 'View work →',
+      colSpan: 1,
     },
   ],
 };
-
-
-
-
-
