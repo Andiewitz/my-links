@@ -5,10 +5,9 @@ interface ProfileProps {
   name: string;
   bio: string;
   avatarUrl: string;
-  badge?: string;
 }
 
-export function Profile({ name, bio, avatarUrl, badge }: ProfileProps) {
+export function Profile({ name, bio, avatarUrl }: ProfileProps) {
   return (
     <motion.div
       initial={{ opacity: 0, y: 16 }}
@@ -32,16 +31,9 @@ export function Profile({ name, bio, avatarUrl, badge }: ProfileProps) {
         </motion.div>
       </div>
 
-      {/* Name + badge + bio */}
+      {/* Name + bio */}
       <div className="space-y-2">
-        <div className="flex items-center justify-center gap-2.5">
-          <h1 className="text-2xl font-bold tracking-tight text-foreground">{name}</h1>
-          {badge && (
-            <span className="px-2.5 py-0.5 bg-muted text-muted-foreground text-[10px] font-semibold uppercase tracking-widest rounded-full border border-border">
-              {badge}
-            </span>
-          )}
-        </div>
+        <h1 className="text-2xl font-bold tracking-tight text-foreground">{name}</h1>
         <p className="text-[14px] text-muted-foreground max-w-xs mx-auto leading-relaxed font-normal">
           {bio}
         </p>

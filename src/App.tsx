@@ -33,26 +33,13 @@ function App() {
   return (
     <main className="relative min-h-dvh flex flex-col items-center px-4 py-12 overflow-x-hidden">
       {/* Content wrapper */}
-      <div className="w-full max-w-xl flex flex-col items-center">
+      <div className="w-full max-w-xl flex flex-col items-center pt-6">
         
-        {/* Header bar */}
-        <div className="w-full flex justify-center items-center mb-10">
-          <motion.div
-            initial={{ opacity: 0, y: -8 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.4 }}
-            className="px-3 py-1 rounded-full bg-muted border border-border text-[10px] font-bold uppercase tracking-widest text-muted-foreground"
-          >
-            ✦ Creator Stack
-          </motion.div>
-        </div>
-
         {/* Profile Info */}
         <Profile
           name={config.profile.name}
           bio={config.profile.bio}
           avatarUrl={config.profile.avatarUrl}
-          badge={config.profile.badge}
         />
 
         {/* Social connections */}
