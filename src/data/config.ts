@@ -1,4 +1,5 @@
-import { Globe, Briefcase, Github, Twitter, Linkedin, Instagram, Youtube } from 'lucide-react';
+import { Globe, Briefcase } from 'lucide-react';
+import { FaGithub, FaXTwitter, FaLinkedin, FaInstagram, FaYoutube } from 'react-icons/fa6';
 
 export const config = {
   profile: {
@@ -8,11 +9,11 @@ export const config = {
     badge: 'Open to Work',
   },
   socials: [
-    { name: 'GitHub',    url: 'https://github.com/Andiewitz',                      Icon: Github,    color: '#a78bfa' },
-    { name: 'X',         url: 'https://x.com/andrei_gracie',                        Icon: Twitter,   color: '#a78bfa' },
-    { name: 'LinkedIn',  url: 'https://www.linkedin.com/in/andrei-g-b02017390/',    Icon: Linkedin,  color: '#38bdf8' },
-    { name: 'Instagram', url: 'https://www.instagram.com/vhernardgalleto/',         Icon: Instagram, color: '#ec4899' },
-    { name: 'YouTube',   url: 'https://www.youtube.com/@ilikeburge',                Icon: Youtube,   color: '#f87171' },
+    { name: 'GitHub',    url: 'https://github.com/Andiewitz',                      Icon: FaGithub,    color: '#a78bfa' },
+    { name: 'X',         url: 'https://x.com/andrei_gracie',                        Icon: FaXTwitter,   color: '#a78bfa' },
+    { name: 'LinkedIn',  url: 'https://www.linkedin.com/in/andrei-g-b02017390/',    Icon: FaLinkedin,  color: '#38bdf8' },
+    { name: 'Instagram', url: 'https://www.instagram.com/vhernardgalleto/',         Icon: FaInstagram, color: '#ec4899' },
+    { name: 'YouTube',   url: 'https://www.youtube.com/@ilikeburge',                Icon: FaYoutube,   color: '#f87171' },
   ],
   links: [
     {
