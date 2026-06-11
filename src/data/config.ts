@@ -17,6 +17,15 @@ export const config = {
   ],
   links: [
     {
+      title: 'New',
+      description: 'Tech Writing & Blog',
+      date: 'Just now',
+      url: 'https://dev.to',
+      Icon: Sparkles,
+      iconColor: 'text-blue-500',
+      titleColor: 'text-blue-500',
+    },
+    {
       title: 'Featured',
       description: 'Meshwork Studio',
       date: 'Live Now',
@@ -33,15 +42,6 @@ export const config = {
       Icon: Briefcase,
       iconColor: 'text-emerald-500',
       titleColor: 'text-emerald-500',
-    },
-    {
-      title: 'New',
-      description: 'Tech Writing & Blog',
-      date: 'Just now',
-      url: 'https://dev.to',
-      Icon: Sparkles,
-      iconColor: 'text-blue-500',
-      titleColor: 'text-blue-500',
     },
   ],
 };
